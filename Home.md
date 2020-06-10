@@ -1,5 +1,5 @@
 Welcome to the Lending-Club wiki!
 
-Useful links are (here)
+Useful links are <a href='https://github.com/simondyates/Lending-Club/wiki/Useful-Links-and-Contact-Details'>here</a>.
 
-Meeting minutes are stored (here)
+The minutes or our last meeting are <a href=''>here</a>.
