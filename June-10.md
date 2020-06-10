@@ -4,10 +4,10 @@
 * All 4 to meet early Friday afternoon to share progress prior to the Aiko meeting.
 
 ## Tasks
-###Dan T
+### Dan T
 **Major**: Lay out the framework for portfolio construction using 3 portfolio segments – high, medium and low risk with the objective of maximizing return/risk ratio. Risk ratio = expected shortfall and/or max drawdown.
 
-###Rob A.
+### Rob A.
 **Major**:Research the feasibility of applying survival time analysis to the dataset of accepted loans. Basically, we want to know if given the tight time frame we can model early termination and include that in our optimization algo for portfolio selection.
 **Minor**: Portfolio construction with Dan T.
 
