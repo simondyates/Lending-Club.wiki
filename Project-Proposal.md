@@ -137,5 +137,5 @@ However, in the post-COVID era, the behavior of borrowers and lenders may change
 **Milestone 2:** multiple trained models and clear conclusions summarized in a presentation
 •	2 day buffer period to hone presentation / perform additional analysis
 
- 
+ ![](https://github.com/simondyates/Lending-Club/blob/master/project_plan.png)
 
