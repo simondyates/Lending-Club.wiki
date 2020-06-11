@@ -1,7 +1,7 @@
 ### Emails
 [Robert](https://github.com/rknatuahene): **please enter something**
 
-[Dmitri](https://github.com/dlevonian): **please enter something**
+[Dmitri](https://github.com/dlevonian): dlevonian@gmail.com
 
 [Dan](https://github.com/DanTole): dantoledano08@gmail.com
 
