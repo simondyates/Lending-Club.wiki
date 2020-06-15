@@ -1,4 +1,4 @@
-I updated `LoanPV.py` to populate both a risk-free rate field (`RF_rate`) and a PV.
+I updated `LoanPV.py` to populate both a risk-free rate field (`RF_rate`) and a PV.  The file takes 5 - 10 minutes to run.
 
 The rate is selected based on the `last_pymnt_d` for the loan from the choices in `/macroData/Rates.csv` as 
 * Fed funds if < 15 days
