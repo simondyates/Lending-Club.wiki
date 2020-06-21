@@ -8,6 +8,8 @@
 [Simon](https://github.com/simondyates): simon.yates@gmail.com
 
 ## Useful Links
+The Google Drive shared by Dmitri is <a href='https://drive.google.com/drive/folders/1HP-T78yaY4Tc_JoLUuu5JrOtFNCk0gLL'>here</a>.
+
 The Lending Club S3 statement that Dmitri found is <a href='
 https://ir.lendingclub.com/Cache/IRCache/c044dc78-d0db-4d62-5e77-a1b3b98c0a19.PDF?O=PDF&T=&Y=&D=&FID=c044dc78-d0db-4d62-5e77-a1b3b98c0a19&iid=4213397'>here</a>.  
 
